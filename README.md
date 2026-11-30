@@ -183,6 +183,7 @@ certutil -scinfo
 #### Jobs
   - [USAJOBS](https://www.usajobs.gov/)
   - [ClearanceJobs](https://www.clearancejobs.com/)
+  - [DFAS: PFI Service Member Tours](https://www.dfas.mil/PFI/PFI-Military/)
 
 ---
 
