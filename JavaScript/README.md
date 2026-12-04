@@ -1,5 +1,5 @@
 ## Userscript Manager
-- Violentmonkey ([GitHub](https://github.com/Violentmonkey)) — [Chromium-based browsers](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Firefox-based browsers](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)
+- Violentmonkey ([GitHub](https://github.com/violentmonkey/violentmonkey)) — [Chromium-based browsers](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) | [Firefox-based browsers](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/)
 
 --- 
 
